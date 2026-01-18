@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>JANVI TOUR & TRAVELS | Premium Indore Taxi Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root { --gold: #D4AF37; }
+        * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #000; color: #e2e2e2; scroll-behavior: smooth; overflow-x: hidden; padding-bottom: 120px; }
+        .bg-glow { position: fixed; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%); z-index: -1; filter: blur(80px); animation: float 20s infinite alternate; }
+        @keyframes float { 0% { transform: translate(-20%, -20%); } 100% { transform: translate(40%, 40%); } }
+        .font-luxury { font-family: 'Cinzel', serif; }
+        .gold-grad { background: linear-gradient(to right, #bf953f, #fcf6ba, #aa771c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass-panel { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(25px) saturate(160%); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8); border-radius: 2rem; transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .glass-panel:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(212, 175, 55, 0.4); }
+        .video-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: brightness(0.3); }
+        section { padding-top: 60px; padding-bottom: 60px; position: relative; }
+        .liquid-glass-bar { position: fixed; bottom: 25px; left: 50%; transform: translateX(-50%); width: 90%; max-width: 400px; background: rgba(15, 15, 15, 0.6); backdrop-filter: blur(30px) saturate(200%); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 3rem; display: flex; padding: 10px; gap: 10px; z-index: 1000; }
+        .liquid-btn { flex: 1; padding: 14px; border-radius: 2rem; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; text-transform: uppercase; font-size: 10px; transition: 0.4s; letter-spacing: 1px; }
+        .btn-call { background: rgba(212, 175, 55, 0.15); color: #D4AF37; border: 1px solid rgba(212, 175, 55, 0.3); }
+        .btn-wa { background: rgba(37, 211, 102, 0.1); color: #25D366; border: 1px solid rgba(37, 211, 102, 0.2); }
+        input { background: rgba(255,255,255,0.05) !important; border: 1px solid rgba(255,255,255,0.1) !important; color: white !important; border-radius: 12px !important; padding: 12px !important; width: 100%; margin-bottom: 15px; outline: none; transition: 0.3s; }
+        input:focus { border-color: var(--gold) !important; background: rgba(255,255,255,0.08) !important; }
+        .route-card { cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+    <video autoplay muted loop playsinline class="video-bg"><source src="https://assets.mixkit.co/videos/preview/mixkit-car-driving-on-a-highway-at-sunset-34538-large.mp4" type="video/mp4"></video>
+
+    <div class="fixed top-4 left-1/2 -translate-x-1/2 z-[100] w-[90%] max-w-2xl">
+        <div class="glass-panel py-3 px-4 text-center !rounded-full border-white/10">
+            <p class="text-[7px] md:text-[10px] uppercase tracking-[0.4em] font-bold text-gray-300 italic">Managed by Deepak Prajapat</p>
+        </div>
+    </div>
+
+    <section class="min-h-screen flex items-center justify-center text-center px-4">
+        <div class="relative z-10 w-full" data-aos="zoom-out" data-aos-duration="2000">
+            <h1 class="font-luxury text-6xl md:text-[11rem] font-bold mb-2 gold-grad leading-none tracking-tighter drop-shadow-2xl">JANVI</h1>
+            <h2 class="font-luxury text-lg md:text-5xl text-white mb-10 tracking-[0.4em]">TOUR & TRAVELS</h2>
+            <div class="glass-panel inline-flex flex-col gap-2 p-6 mb-12 w-full max-w-md">
+                <a href="tel:9826052784" class="text-xl md:text-3xl font-bold tracking-[0.2em] text-[#D4AF37]">98260 52784</a>
+                <a href="tel:7697692425" class="text-xl md:text-3xl font-bold tracking-[0.2em] text-[#D4AF37]">76976 92425</a>
+                <p class="text-[8px] uppercase tracking-[0.4em] text-white/50 mt-4 border-t border-white/10 pt-4">Indore's Benchmark in Premium Travel</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-10"><h3 class="font-luxury text-xl gold-grad tracking-widest uppercase">Tap to Book Route</h3></div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div onclick="window.open('https://wa.me/919826052784?text=Hello Janvi Tour %26 Travels,%0A%0A*BOOKING REQUEST*%0A----------------------------%0A*Route:* Indore ⇌ Ujjain%0A----------------------------%0APlease confirm availability.', '_blank')" class="glass-panel p-8 route-card text-center md:text-left" data-aos="fade-up">
+                <h4 class="font-bold text-white text-sm mb-2 uppercase tracking-widest">Indore ⇌ Ujjain</h4>
+                <p class="text-[10px] text-[#D4AF37] font-bold uppercase tracking-widest">Book Now on WhatsApp →</p>
+            </div>
+            <div onclick="window.open('https://wa.me/919826052784?text=Hello Janvi Tour %26 Travels,%0A%0A*BOOKING REQUEST*%0A----------------------------%0A*Route:* Indore ⇌ Omkareshwar%0A----------------------------%0APlease confirm availability.', '_blank')" class="glass-panel p-8 route-card text-center md:text-left" data-aos="fade-up" data-aos-delay="100">
+                <h4 class="font-bold text-white text-sm mb-2 uppercase tracking-widest">Indore ⇌ Omkareshwar</h4>
+                <p class="text-[10px] text-[#D4AF37] font-bold uppercase tracking-widest">Book Now on WhatsApp →</p>
+            </div>
+            <div onclick="window.open('https://wa.me/919826052784?text=Hello Janvi Tour %26 Travels,%0A%0A*BOOKING REQUEST*%0A----------------------------%0A*Route:* Indore ⇌ Bhopal%0A----------------------------%0APlease confirm availability.', '_blank')" class="glass-panel p-8 route-card text-center md:text-left" data-aos="fade-up" data-aos-delay="200">
+                <h4 class="font-bold text-white text-sm mb-2 uppercase tracking-widest">Indore ⇌ Bhopal</h4>
+                <p class="text-[10px] text-[#D4AF37] font-bold uppercase tracking-widest">Book Now on WhatsApp →</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 max-w-3xl mx-auto" id="inquiry">
+        <div class="glass-panel p-8 md:p-12 border-white/20 shadow-gold/10" data-aos="zoom-in">
+            <h2 class="font-luxury text-2xl text-[#D4AF37] mb-8 text-center tracking-widest uppercase">Quick Inquiry</h2>
+            <form id="inquiryForm">
+                <input type="text" id="custName" placeholder="Your Name" required>
+                <input type="tel" id="custPhone" placeholder="Mobile Number" required>
+                <input type="text" id="custDest" placeholder="Destination (e.g. Ujjain, Airport)" required>
+                <button type="submit" class="w-full bg-[#D4AF37] text-black font-bold py-4 rounded-xl uppercase tracking-widest hover:bg-white transition-all">Send Inquiry via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="px-6 max-w-7xl mx-auto">
+        <div class="glass-panel p-8 md:p-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="text-[#D4AF37] font-bold tracking-[0.4em] uppercase text-[8px] mb-3 block">Owner & Founder</span>
+                <h2 class="font-luxury text-3xl md:text-5xl text-white mb-6 italic">Deepak Prajapat</h2>
+                <p class="text-gray-400 text-sm md:text-base italic leading-relaxed">"Safar wahi jo sukoon de." Under Deepak ji's expertise, we ensure every mile is safe, every car is clean, and every client is family.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4 text-center">
+                <div class="glass-panel !bg-white/5 p-6"><h4 class="text-xl font-bold gold-grad">15+</h4><p class="text-[7px] uppercase tracking-widest text-gray-500">Years Trust</p></div>
+                <div class="glass-panel !bg-white/5 p-6"><h4 class="text-xl font-bold gold-grad">100%</h4><p class="text-[7px] uppercase tracking-widest text-gray-500">Safety</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 max-w-4xl mx-auto">
+        <div class="glass-panel p-10 text-center border-white/20" data-aos="zoom-in">
+            <h2 class="font-luxury text-xl text-[#D4AF37] mb-6 tracking-widest uppercase">Elite Headquarters</h2>
+            <p class="text-gray-300 italic text-xs md:text-lg leading-relaxed mb-6">290, Bhagirathpura, Near Banjari Mata Temple, Opposite Shri Ram Mandir, Indore, MP</p>
+        </div>
+    </section>
+
+    <footer class="py-16 text-center px-6">
+        <div class="font-luxury text-xl gold-grad mb-4 tracking-[0.2em]">JANVI TOUR & TRAVELS</div>
+        <p class="text-[9px] text-gray-500 uppercase tracking-[0.3em] mb-6">© 2026 | Proprietary of Deepak Prajapat</p>
+        <div class="glass-panel inline-block py-2 px-6 border-white/5">
+            <p class="text-[9px] text-gray-400 italic">Architected by <span class="text-[#D4AF37] font-bold uppercase">Rudra Prajapat</span></p>
+        </div>
+    </footer>
+
+    <div class="liquid-glass-bar">
+        <a href="tel:9826052784" class="liquid-btn btn-call"><i class="fas fa-phone-alt"></i><span>Call</span></a>
+        <a href="https://wa.me/919826052784?text=Hi, I want to book a ride." class="liquid-btn btn-wa"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Final Fixed Inquiry Logic
+        document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = encodeURIComponent(document.getElementById('custName').value);
+            const phone = encodeURIComponent(document.getElementById('custPhone').value);
+            const dest = encodeURIComponent(document.getElementById('custDest').value);
+            const ownerPhone = "919826052784";
+            
+            const message = "Hello Janvi Tour %26 Travels,%0A%0A" + 
+                            "*NEW WEBSITE INQUIRY*%0A" +
+                            "----------------------------%0A" +
+                            "*Name:* " + name + "%0A" +
+                            "*Phone:* " + phone + "%0A" +
+                            "*Destination:* " + dest + "%0A" +
+                            "----------------------------%0A" +
+                            "Please provide the best quote.";
+            
+            window.open("https://wa.me/" + ownerPhone + "?text=" + message, '_blank');
+        });
+    </script>
+</body>
+</html>
